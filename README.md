@@ -29,7 +29,7 @@ Build and deploy a regression model to predict median house prices in California
 # How to Run the Project
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/california-house-price-prediction.git
+   git clone https://github.com/emenyinelly/california-house-price-prediction.git
    cd california-house-price-prediction
 
 2. Install dependencies:
